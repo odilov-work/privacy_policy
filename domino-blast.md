@@ -2,7 +2,7 @@
 
 **Effective December 17, 2026**
 
-Domino Blast! is a puzzle game you can play offline without a game account. This policy explains how the developers of Domino Blast! handle information when you play on Android or iOS or contact us. The online features described below apply only to versions that include them.
+Domino Blast! is a puzzle game for Android and iOS. You can play offline. The online features below depend on your version and settings.
 
 ## 1. Information stored on your device
 
@@ -10,23 +10,23 @@ The game saves your board, tiles, score, best score, round, recent moves, hints,
 
 ## 2. Data collection and sharing
 
-When online, versions with [Firebase Remote Config](https://firebase.google.com/support/privacy) use it to retrieve game settings. Google processes a Firebase installation ID, app identifiers, app and software versions, country and language codes, time zone and network information such as the IP address. The game does not send Firebase your board, scores or coin balance.
+When online, versions with [Firebase Remote Config](https://firebase.google.com/support/privacy) retrieve game settings. Google processes installation and app identifiers, software versions, country and language codes, time zone and network information such as your IP address. [Firebase Authentication](https://firebase.google.com/support/privacy) uses IP addresses and technical information about your device and app for sign-in, security and abuse prevention.
 
-On Android, [Google Play Games may sign you in automatically](https://support.google.com/googleplay/answer/3129346?hl=en), depending on your Google settings. You can play without signing in. If you are signed in and the leaderboard is enabled, the game sends your final score to Google Play Games when you finish a round of play. Google links the score to your player profile. The leaderboard displays player names, avatars, ranks and scores. Your Play Games privacy settings affect who can see your results. The game does not request your friend list.
+In versions with cloud saves, Firebase Authentication automatically creates or restores a game profile. On Android, the game tries to sign in with [Google Play Games](https://support.google.com/googleplay/answer/3129346?hl=en). It uses a temporary authorization code to link or recover your profile. If Play Games is unavailable, you can play as a guest. A guest profile may be lost if you reinstall or change devices.
 
-Google Play Games also collects usage and diagnostic data to improve the service and its stability. The game does not include ads or Firebase Analytics. We do not sell personal information, share it for advertising, track your precise location or access your contacts, camera or microphone.
+Cloud Firestore stores your account ID, earned coin balance, best score, daily reward stage and last claim date, tutorial status and save times. This lets the game restore progress and reconcile changes across devices. The board and individual moves stay on your device.
+
+When the in-game leaderboard is enabled, participation is automatic. We store a generated nickname and avatar, a separate random leaderboard ID, game count, last game ID, last score and daily, weekly and all-time best scores. Scores from completed games may be sent when you reconnect. Other players can see the leaderboard ID, nickname, avatar, score and rank. This leaderboard is independent of Play Games profile visibility. We do not display your Firebase account ID, email, Google photo or coin balance on it.
+
+Earlier Android versions use the Google Play Games leaderboard. Signed-in players submit final scores to Google and their Play Games names, avatars and results appear according to Google profile settings. Google Play Games also processes interactions and diagnostics to operate and improve its services. We do not request a friends list. The game has no ads or Firebase Analytics. We do not sell personal data or share it for advertising.
 
 ## 3. Storage, security, and deletion
 
-Domino Blast! uses the app’s private storage on your device. We do not keep a copy of your saved game on our servers. Starting a new game replaces your current game but keeps your best score and settings.
+The game uses private app storage and encrypted connections to Google services. We use the Frankfurt region for our Firestore database. Google may process other service data in other locations. We retain profile data and scores to operate the game, restore progress and display rankings until the account is deleted or the data is no longer needed. A ranking period ending does not by itself erase its records.
 
-To remove all local game data, delete the app on iOS or uninstall it on Android. On Android you can also clear the app’s storage in Settings. This also removes your local best score and preferences.
+To request deletion of your Domino Blast! account and associated data, open Settings → Delete account and data or use the [account and data deletion page](https://odilov-work.github.io/privacy_policy/domino-blast/delete.html). You can also contact support without reinstalling. We may ask for information to verify ownership. Once verified, we remove the game profile, cloud progress, leaderboard entries and linked identifiers, except records we must retain by law. You can also request deletion of specific data.
 
-Depending on your device settings, Android or iOS may back up or transfer app data and restore it when you reinstall the game or change devices. We cannot access or delete these backups. You can manage them through your device or backup provider.
-
-The Google services described here encrypt data in transit. Google retains the Firebase installation ID until a deletion request is made through Firebase. Removal from live and backup systems can take up to 180 days after that request.
-
-Clearing the app’s storage does not delete your online scores. To delete data Google Play Games holds for this game, [open your Play Games profile](https://play.google.com/games/profile), go to Your Data and choose Domino Blast! under the option to [delete individual game data](https://support.google.com/googleplay/answer/9130646?hl=en). You can also manage visibility and automatic sign-in in your Google settings. For help with data deletion, contact us below.
+Uninstalling or clearing app storage removes local progress and settings but does not delete cloud data. Your device may restore a backup. Manage backups separately through your device provider. For older Play Games scores, open your Play Games profile, go to Your Data and [delete individual game data](https://support.google.com/googleplay/answer/9130646?hl=en) for Domino Blast! Deleting your game profile does not delete your Google account.
 
 ## 4. Support emails
 
